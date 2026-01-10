@@ -1,0 +1,5 @@
+{
+  "name": "SmartNexus Calc",
+  "description": "A premium scientific calculator and live currency converter powered by Gemini 3 search grounding.",
+  "requestFramePermissions": []
+}
