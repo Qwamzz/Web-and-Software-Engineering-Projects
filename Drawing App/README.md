@@ -1,8 +1,6 @@
 <img width="1705" height="772" alt="image" src="https://github.com/user-attachments/assets/0e529c22-3e8d-458e-a275-14aa2d84c9f8" />
 
 
-# Run and deploy your AI Studio app
-
 This contains everything you need to run your app locally.
 
 
