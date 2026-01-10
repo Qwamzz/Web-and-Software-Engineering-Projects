@@ -1,12 +1,10 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+<img width="1898" height="752" alt="image" src="https://github.com/user-attachments/assets/516f5953-0ec0-433d-bf54-3e7a475a449d" />
 
-# Run and deploy your AI Studio app
+A computer vision project demonstrating real-time object detection, OCR, spatial analysis, and intelligent visual insights.
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1vCZaG4Q04RwQikfqHqt6bC70I9l1Y5h5
+
 
 ## Run Locally
 
