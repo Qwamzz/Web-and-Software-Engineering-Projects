@@ -1,0 +1,5 @@
+{
+  "name": "Drawing App",
+  "description": "A collaborative AI drawing partner that helps you describe, refine, and reimagine your sketches using Google's Gemini API.",
+  "requestFramePermissions": []
+}
