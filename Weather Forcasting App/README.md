@@ -3,8 +3,6 @@
 
 
 
-View app: https://ai.studio/apps/drive/19g8bwTrhFiHiyVvA19UyhG-GUn_Ldbn5
-
 ## Run Locally
 
 **Prerequisites:**  Node.js
