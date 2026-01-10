@@ -1,0 +1,7 @@
+{
+  "name": "VisionQuest AI",
+  "description": "An advanced computer vision application that leverages Gemini 3 Pro to analyze real-time video streams, identify objects, extract text, and provide deep semantic understanding of your environment.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
