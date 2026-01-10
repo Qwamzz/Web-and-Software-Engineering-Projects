@@ -1,0 +1,8 @@
+
+{
+  "name": "SkyCast",
+  "description": "A sophisticated AI-powered weather forecasting dashboard featuring real-time data analysis, 7-day predictions, and personalized lifestyle advice driven by Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
